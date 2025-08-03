@@ -74,3 +74,6 @@ build/
 !**/ios/**/default.perspectivev3
 
 node_modules
+
+# FVM Version Cache
+.fvm/
